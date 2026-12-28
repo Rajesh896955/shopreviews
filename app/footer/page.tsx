@@ -1,4 +1,7 @@
 
+"use client";
+
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   Mail,
@@ -8,6 +11,12 @@ import {
 } from "lucide-react";
 
 export default function Footer() {
+  const [year, setYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    setYear(new Date().getFullYear());
+  }, []);
+
   return (
     <footer className="bg-[#0B172A] text-white">
 
@@ -220,7 +229,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-5 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
 
           <p className="text-sm text-slate-500 text-center">
-            © {new Date().getFullYear()} ShopReview. All rights reserved.
+            © {year ?? ""} ShopReview. All rights reserved.
           </p>
 
           <div className="flex gap-6 text-sm text-slate-500">
