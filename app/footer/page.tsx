@@ -194,7 +194,7 @@ export default function Footer() {
               <div>
                 <p className="text-xs text-slate-500">Email Us</p>
                 <p className="text-sm text-slate-300">
-                  support@shopreview.com
+                  shopprofile8969@gmail.com
                 </p>
               </div>
             </div>
@@ -204,7 +204,7 @@ export default function Footer() {
               <div>
                 <p className="text-xs text-slate-500">Call Us</p>
                 <p className="text-sm text-slate-300">
-                  +91 XXXXX XXXXX
+                  +91 8920504484
                 </p>
               </div>
             </div>
